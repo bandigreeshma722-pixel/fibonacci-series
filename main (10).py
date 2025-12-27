@@ -1,0 +1,11 @@
+def fibonacciseries(n):
+    a=0
+    b=0
+    for i in range(1,n):
+        print(a,end=" ")
+        c=a+b
+        a=b
+        b=c
+n=int(input())
+fibonacciseries(n)
+    
